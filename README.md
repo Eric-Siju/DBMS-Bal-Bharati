@@ -1,1 +1,2 @@
-# DBMS-Bal-Bharati
+College/School Database Management System Project
+Class 12
